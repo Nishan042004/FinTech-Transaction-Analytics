@@ -1,0 +1,63 @@
+<svg viewBox="0 0 500 900" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="500" height="900" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="250" y="35" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">FinTech Data Architecture</text>
+
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L6,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- Node template: rect + text -->
+  <!-- 1. IBM Dataset -->
+  <rect x="150" y="60" width="200" height="55" rx="10" fill="#1F4E9C"/>
+  <text x="250" y="93" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600">IBM Dataset</text>
+  <line x1="250" y1="115" x2="250" y2="150" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 2. AWS S3 -->
+  <rect x="150" y="150" width="200" height="55" rx="10" fill="#F5A623"/>
+  <text x="250" y="183" text-anchor="middle" font-size="16" fill="#000000" font-weight="600">AWS S3</text>
+  <line x1="250" y1="205" x2="250" y2="240" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 3. Python Data Quality -->
+  <rect x="110" y="240" width="280" height="55" rx="10" fill="#2E86F5"/>
+  <text x="250" y="266" text-anchor="middle" font-size="15" fill="#ffffff" font-weight="600">Python Data Quality</text>
+  <text x="250" y="286" text-anchor="middle" font-size="15" fill="#ffffff" font-weight="600">Assessment</text>
+  <line x1="250" y1="295" x2="250" y2="330" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 4. Databricks PySpark -->
+  <rect x="110" y="330" width="280" height="55" rx="10" fill="#2E86F5"/>
+  <text x="250" y="356" text-anchor="middle" font-size="15" fill="#ffffff" font-weight="600">Databricks</text>
+  <text x="250" y="376" text-anchor="middle" font-size="15" fill="#ffffff" font-weight="600">(PySpark)</text>
+  <line x1="250" y1="385" x2="250" y2="420" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 5. Bronze -->
+  <rect x="150" y="420" width="200" height="50" rx="10" fill="#CD7F32"/>
+  <text x="250" y="451" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600">Bronze Layer</text>
+  <line x1="250" y1="470" x2="250" y2="500" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 6. Silver -->
+  <rect x="150" y="500" width="200" height="50" rx="10" fill="#A9A9A9"/>
+  <text x="250" y="531" text-anchor="middle" font-size="16" fill="#000000" font-weight="600">Silver Layer</text>
+  <line x1="250" y1="550" x2="250" y2="580" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 7. Gold -->
+  <rect x="150" y="580" width="200" height="50" rx="10" fill="#E8B800"/>
+  <text x="250" y="611" text-anchor="middle" font-size="16" fill="#000000" font-weight="600">Gold Layer</text>
+  <line x1="250" y1="630" x2="250" y2="665" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 8. Databricks SQL -->
+  <rect x="120" y="665" width="260" height="55" rx="10" fill="#2E86F5"/>
+  <text x="250" y="698" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600">Databricks SQL</text>
+  <line x1="250" y1="720" x2="250" y2="755" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 9. Power BI -->
+  <rect x="150" y="755" width="200" height="55" rx="10" fill="#F2C811"/>
+  <text x="250" y="788" text-anchor="middle" font-size="16" fill="#000000" font-weight="700">Power BI</text>
+
+  <!-- Footer -->
+  <text x="250" y="850" text-anchor="middle" font-size="12" fill="#888888">S3 → Data Quality → Databricks Medallion Architecture → BI</text>
+</svg>
